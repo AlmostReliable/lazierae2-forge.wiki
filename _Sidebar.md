@@ -1,5 +1,6 @@
 ## General
 - [Home]
+- [Functionality]
 
 ## Integration
 - [CraftTweaker]
@@ -7,5 +8,6 @@
 
 <!-- Links -->
 [home]: https://github.com/AlmostReliable/lazierae2-forge/wiki
+[functionality]: https://github.com/AlmostReliable/lazierae2-forge/wiki/functionality
 [crafttweaker]: https://github.com/AlmostReliable/lazierae2-forge/wiki/crafttweaker
 [kubejs]: https://github.com/AlmostReliable/lazierae2-forge/wiki/kubejs
