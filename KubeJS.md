@@ -44,8 +44,9 @@ event.custom({
 ```
 
 ## Examples
-Examples can be found [here](recipes).
+Examples can be found [here for 1.16][recipes16] and [here for 1.18][recipes18].
 
 <!-- Links -->
 [kubejs]: https://www.curseforge.com/minecraft/mc-mods/kubejs-forge
-[here]: https://github.com/AlmostReliable/lazierae2-forge/tree/1.16/src/generated/resources/data/appliedenergistics2/recipes
+[recipes16]: https://github.com/AlmostReliable/lazierae2-forge/tree/1.16/src/generated/resources/data/appliedenergistics2/recipes
+[recipes18]: https://github.com/AlmostReliable/lazierae2-forge/tree/1.18/src/generated/resources/data/appliedenergistics2/recipes
