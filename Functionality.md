@@ -61,11 +61,34 @@ They will show the required ingredients, the output, the required energy as well
 
 ![jei]
 
-You can access a machine's JEI/REI page by clicking the machine name at the top of the GUI.
+You can access a machine's JEI/REI page by clicking the machine name at the top of the GUI.<br>
+**NOTE:** Since Minecraft 1.18.2, there is now an `R` button next to the energy buffer you have to click.
 
 Since machines and their recipes are affected by the number of installed upgrades, the progress arrow will have a nice overview of the changed values whenever there is recipe processing.
 
 ![recipe_info]
+
+## ME Requester
+
+The ME Requester is a block that has to be attached to an ME network in order to work.<br>
+Its purpose is to keep up to 6 different item types in stock.
+
+You can open its configuration GUI when right-clicking it. Everything you need to know is explained in that GUI.<br>
+**A Tip:** If you want to configure a specific item that you don't have on you right now, you can also drag and drop the respective item from the JEI page.
+
+A side note about a request's `Batch`:<br>
+While the request count defines the amount of items you want to keep in stock, the batch size defines how many items are requested at once every time the Requester starts a new job.
+
+To make this more clear, here's a small example:<br>
+Let's say you got a crafting pattern for 4 planks from 1 log and you configure the Requester with the planks, a count of 10 and a batch size of 20.
+What will happen is that the Requester tracks the number of planks you got in your storage system. As soon as the number of planks falls **below** 10, it will request a new batch of planks.
+
+That's where the batch size comes into play. Instead of requesting 1 plank recipe at a time (which would actually give you 4 planks), it will instantly request 20 because that's your batch size. Note: 20 defines the number of planks and not the number of recipes otherwise you would get 80 planks.
+
+If the crafting progress is over, you will have 20 planks in your storage network and the amount needs to fall below 10 again for the next request.
+
+![requester_gui]
+![requester_preview]
 
 <!-- images -->
 [gui]: https://i.imgur.com/FFh9llw.png
@@ -79,3 +102,5 @@ Since machines and their recipes are affected by the number of installed upgrade
 [saved]: https://i.imgur.com/6sQlMdI.png
 [jei]: https://i.imgur.com/rikb3qP.png
 [recipe_info]: https://i.imgur.com/MmhfbSS.png
+[requester_preview]: https://i.imgur.com/ofiWX1S.png
+[requester_gui]: https://i.imgur.com/SQRkqQS.png
