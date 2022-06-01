@@ -2,12 +2,12 @@
 - [Home]
 - [Functionality]
 
-## Integration
-- [CraftTweaker]
-- [KubeJS]
+## Integration 1.16
+- [CraftTweaker][crt16]
+- [KubeJS][kube16]
 
 <!-- Links -->
 [home]: https://github.com/AlmostReliable/lazierae2-forge/wiki
 [functionality]: https://github.com/AlmostReliable/lazierae2-forge/wiki/functionality
-[crafttweaker]: https://github.com/AlmostReliable/lazierae2-forge/wiki/crafttweaker
-[kubejs]: https://github.com/AlmostReliable/lazierae2-forge/wiki/kubejs
+[crt16]: https://github.com/AlmostReliable/lazierae2-forge/wiki/CraftTweaker-1.16
+[kube16]: https://github.com/AlmostReliable/lazierae2-forge/wiki/KubeJS-1.16
