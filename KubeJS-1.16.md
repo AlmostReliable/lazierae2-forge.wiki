@@ -1,8 +1,9 @@
 > This page shows everything you need to know about adjusting the recipes with the help of [KubeJS].
 
 ## Recipe IDs
+
 Since all processing recipes have the same format, all methods can be applied to all 4 machines.
-They only differ in their id which is the following:
+They only differ in their ids which are the following:
 ```
 aggregator -> Fluix Aggregator
 centrifuge -> Pulse Centrifuge
@@ -10,16 +11,19 @@ energizer -> Crystal Energizer
 etcher -> Circuit Etcher
 ```
 
-## Recipe Validation
-All recipes support ingredients as inputs which means that you can also use tags.
+## Recipe Structure
 
-The Aggregator and the Etcher support up to 3 inputs while the Centrifuge and the Energizer only support a single one.
-Everything with 3 input slots can also have fewer ingredients in its input.
+Each recipe consists of up to 3 input ingredients, an output stack, a processing time and an energy cost. The Centrifuge and the Energizer only support one input since they only have one input slot.
 
-Additionally, all recipes support a processing time as well as an energy cost. The energy cost defines how much energy the machine consumes for the **whole recipe**, not just for a tick.
+Inputs are ingredients so they support tags.<br>
+Inputs need to be unique. A machine does not accept the same two items in different input slots. This is necessary to allow easy automation.
+
+The recipe processing time defines the number of ticks it takes to craft the whole recipe. The energy cost defines how much energy the machine consumes for the whole recipe, not per tick.
 
 ## Methods
-Since the mod does not directly implement a KubeJS plugin, you can use the `event.custom()` format for adding recipes.
+
+Since the 1.16 mod does not directly implement a KubeJS plugin, you can use the `event.custom()` format for adding recipes.
+
 ```js
 event.custom({
     type: 'lazierae2:aggregator', // always needed, available ids in Recipe IDs section
@@ -44,9 +48,9 @@ event.custom({
 ```
 
 ## Examples
-Examples can be found [here for 1.16][recipes16] and [here for 1.18][recipes18].
+
+Examples can be found [here][recipes].
 
 <!-- Links -->
 [kubejs]: https://www.curseforge.com/minecraft/mc-mods/kubejs-forge
-[recipes16]: https://github.com/AlmostReliable/lazierae2-forge/tree/1.16/src/generated/resources/data/appliedenergistics2/recipes
-[recipes18]: https://github.com/AlmostReliable/lazierae2-forge/tree/1.18/src/generated/resources/data/ae2/recipes
+[recipes]: https://github.com/AlmostReliable/lazierae2-forge/tree/1.16/src/generated/resources/data/appliedenergistics2/recipes
